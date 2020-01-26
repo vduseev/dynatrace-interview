@@ -4,8 +4,12 @@ version = "0.1.0"
 description = ""
 authors = ["vduseev <vagiz.d@gmail.com>"]
 
+[tool.poetry.scripts]
+my-script = "dynatrace_spacex:main"
+
 [tool.poetry.dependencies]
-python = "^2.7"
+python = "^3.7.2"
+spacex-py = "^1.0.0"
 
 [tool.poetry.dev-dependencies]
 pytest = "^4.6"
