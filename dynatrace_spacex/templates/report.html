@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>{{ title }}</title>
+    <link type="text/css" rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+    <h1>{{ title }}</h1>
+    <table cellspacing='0'>
+        <thead>
+            <tr>
+                <th>Year</th>
+                <th>Rate</th>
+                <th>Success</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for year in data %}
+            <tr>
+                <td>{{ year }}</td>
+                <td>{{ data[year]['rate'] }}</td>
+                <td>{{ data[year]['success'] }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</body>
+
+</html>
