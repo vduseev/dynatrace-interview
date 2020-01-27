@@ -1,5 +1,9 @@
 # dynatrace-spacex
 
+Contents:
+
+* I
+
 ## Installation
 
 ### Docker
@@ -100,6 +104,42 @@ poetry run spacex-reports chart
 
 ![Bar Chart](https://i.ibb.co/mBRWKxF/Screen-Shot-2020-01-27-at-1-43-07-PM.png)
 
+### Using Web App
+
+#### Run the app
+
+**Docker:**
+
+The app will be available at `localhost:80`.
+
+```shell
+docker run --rm -p 80:5000 dspacex
+```
+
+**Local:**
+
+The app will be available at `localhost:5000`.
+
+```shell
+poetry run flask run
+```
+
+#### Display report
+
+```
+http://localhost:<port>/reports
+```
+
+![Report in App](https://i.ibb.co/rKBq1bB/Screen-Shot-2020-01-27-at-4-00-06-PM.png)
+
+#### Display chart
+
+```
+http://localhost:<port>/charts
+```
+
+![Chart in App](https://i.ibb.co/KmFDRcm/Screen-Shot-2020-01-27-at-3-59-51-PM.png)
+
 ## Software specification requirements
 
 ### Features
@@ -108,12 +148,17 @@ poetry run spacex-reports chart
 
   Generate aggregated launch info by year. One row per year. Two columns must be present: percentage of successful launches and 'status' being 'successful' or 'failing'.
 
-* [ ] `FE-2` Provide CLI interface
-* [ ] `FE-3` Launch in Docker
+* [x] `FE-2` Provide CLI interface
+* [x] `FE-3` Launch in Docker
 * [ ] `FE-4` Support being packaged into a python package and provide an API for other programs
 * [ ] `FE-5` Generate chart image depicting statistics of the launch success fruquency
 * [ ] `FE-6` Use statistics methods to predict success rate during the next year
 * [ ] `FE-7` Setup a CI/CD pipeline
+* [x] `FE-8` Display success by year
+* [x] `FE-9` Display chart for earch report
+* [x] `FR-10` Support outputing to CSV file
+* [x] `FR-11` Support outputing to stdout
+* [x] `FR-12` Launch as web app
 
 ### Interfaces/IO
 
@@ -137,6 +182,4 @@ poetry run spacex-reports chart
 
 * `IO-2` http service
 
-### Business logic
-
-## Notes
+   TBD.
