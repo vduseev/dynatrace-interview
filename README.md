@@ -1,9 +1,5 @@
 # dynatrace-spacex
 
-Contents:
-
-* I
-
 ## Installation
 
 ### Docker
